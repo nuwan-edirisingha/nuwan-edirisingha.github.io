@@ -86,7 +86,7 @@ a:hover{color:var(--cyan)}
 .hero-photo img{
   display:block;
   width:100%;
-  max-width:220px;
+  max-width:290px;
   aspect-ratio:4 / 5;
   object-fit:cover;
   border-radius:15px;
