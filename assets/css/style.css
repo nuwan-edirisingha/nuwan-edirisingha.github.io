@@ -86,7 +86,7 @@ a:hover{color:var(--cyan)}
 .hero-photo img{
   display:block;
   width:100%;
-  max-width:290px;
+  max-width:230px;
   aspect-ratio:4 / 5;
   object-fit:cover;
   border-radius:15px;
@@ -416,11 +416,11 @@ code{
   }
 
   .hero-photo img{
-    width:150px;
-    max-width:150px;
-    aspect-ratio:1 / 1;
-    border-radius:50%
-  }
+  width:170px;
+  max-width:170px;
+  aspect-ratio:1 / 1;
+  border-radius:50%
+}
 
   .hero-content{
     width:100%;
