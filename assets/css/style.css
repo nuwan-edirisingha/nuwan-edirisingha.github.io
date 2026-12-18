@@ -78,7 +78,7 @@ a:hover{color:var(--cyan)}
 
 /* PROFILE PHOTO */
 .hero-photo{
-  flex:0 0 30%;
+  flex:0 0 35%;
   display:flex;
   justify-content:center
 }
@@ -86,7 +86,7 @@ a:hover{color:var(--cyan)}
 .hero-photo img{
   display:block;
   width:100%;
-  max-width:230px;
+  max-width:350px;
   aspect-ratio:4 / 5;
   object-fit:cover;
   border-radius:15px;
