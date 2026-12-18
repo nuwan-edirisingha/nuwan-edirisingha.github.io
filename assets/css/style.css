@@ -45,18 +45,20 @@ a:hover{color:var(--cyan)}
 }
 
 /* HERO SECTION */
-.hero{padding:55px 0 55px}
+.hero {
+  padding: 20px 0 25px;
+}
 
 /* Profile + Introduction Layout */
-.hero-container{
-  display:flex;
-  flex-direction:row;
-  align-items:center;
-  gap:45px;
-  max-width:var(--max);
-  width:calc(100% - 40px);
-  margin:0 auto;
-  padding:25px 0;
+.hero-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 35px;
+  max-width: var(--max);
+  width: calc(100% - 40px);
+  margin: 0 auto;
+  padding: 10px 0;
 }
 
 .hero-photo{
