@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certifications | Nuwan Edirisingha</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <style>
+    .cert-page {
+      max-width: 1100px;
+      margin: auto;
+      padding: 55px 24px;
+    }
+
+    .cert-heading {
+      margin-bottom: 35px;
+    }
+
+    .cert-heading h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      margin-bottom: 12px;
+    }
+
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .cert-card {
+      background: var(--card, #151d2b);
+      border: 1px solid var(--line, #293448);
+      border-radius: 16px;
+      padding: 25px;
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      min-height: 190px;
+    }
+
+    .cert-card img {
+      width: 115px;
+      height: 115px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .cert-info h2 {
+      font-size: 1.1rem;
+      margin: 0 0 10px;
+    }
+
+    .cert-info p {
+      margin: 5px 0;
+      color: var(--muted, #aab4c5);
+      font-size: 0.9rem;
+    }
+
+    .cert-status {
+      display: inline-block;
+      margin-top: 10px;
+      color: #51e0d0;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 35px;
+    }
+
+    @media (max-width: 700px) {
+      .cert-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cert-card {
+        padding: 18px;
+      }
+
+      .cert-card img {
+        width: 85px;
+        height: 85px;
+      }
+    }
+
+    @media (max-width: 400px) {
+      .cert-card {
+        align-items: flex-start;
+        gap: 14px;
+      }
+
+      .cert-card img {
+        width: 70px;
+        height: 70px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="cert-page">
+
+    <div class="cert-heading">
+      <p>PROFESSIONAL DEVELOPMENT</p>
+      <h1>Certifications & Credentials</h1>
+      <p>
+        Professional certifications demonstrating expertise in
+        Business Intelligence, Data Analytics and Operational Excellence.
+      </p>
+    </div>
+
+    <div class="cert-grid">
+
+      <article class="cert-card">
+        <img src="assets/images/certifications/pl-300.png"
+             alt="PL-300 Certification Badge">
+        <div class="cert-info">
+          <h2>Power BI Data Analyst Associate</h2>
+          <p>Microsoft | PL-300</p>
+          <span class="cert-status">✓ Certified</span>
+        </div>
+      </article>
+
+      <article class="cert-card">
+        <img src="assets/images/certifications/dp-600.png"
+             alt="DP-600 Certification Badge">
+        <div class="cert-info">
+          <h2>Fabric Analytics Engineer Associate</h2>
+          <p>Microsoft | DP-600</p>
+          <span class="cert-status">✓ Certified</span>
+        </div>
+      </article>
+
+      <article class="cert-card">
+        <img src="assets/images/certifications/lean-green-belt.png"
+             alt="Lean Green Belt Certificate">
+        <div class="cert-info">
+          <h2>Certified Lean Green Belt</h2>
+          <p>Lean & Continuous Improvement</p>
+          <span class="cert-status">✓ Certified</span>
+        </div>
+      </article>
+
+      <article class="cert-card">
+        <img src="assets/images/certifications/tpm.png"
+             alt="TPM Practitioner Certificate">
+        <div class="cert-info">
+          <h2>Certified TPM Practitioner</h2>
+          <p>Total Productive Maintenance</p>
+          <span class="cert-status">✓ Certified</span>
+        </div>
+      </article>
+
+    </div>
+
+    <a class="back-link" href="index.html">
+      ← Back to Portfolio
+    </a>
+
+  </main>
+
+</body>
+</html>
